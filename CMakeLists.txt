@@ -22,6 +22,8 @@ find_package(SQLite3 REQUIRED)
 
 # Main executable
 add_executable(finax
+    src/core/money.cpp
+    src/presentation/format.cpp
     src/main.cpp
 )
 
@@ -36,7 +38,7 @@ target_link_libraries(finax
     PRIVATE
         fmt::fmt
         spdlog::spdlog
-        SQLite::SQLite3
+        SQLite3::SQLite3
 )
 
 # Compiler warnings
